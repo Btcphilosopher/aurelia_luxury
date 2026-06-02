@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia Luxe",
+  "description": "High-Trust Luxury Jewellery Trading, GIA Verification, and Private Marketplace Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
